@@ -1,0 +1,10 @@
+{
+  "description": "Showcases LabMEMS research, expertise, and services with interactive visuals and detailed info to engage partners, students, and collaborators.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
